@@ -1,0 +1,127 @@
+{
+  "id": "windows-diagnostics",
+  "name": "Windows System Diagnostics",
+  "version": "1.1.0",
+  "author": {
+    "name": "Josh Stephens",
+    "email": "josh.stephens@gmail.com",
+    "organization": "EUSD"
+  },
+  "description": "Comprehensive Windows 11 system diagnostics with real-time GPU/CPU monitoring, crash analysis, and multi-format reporting for gaming and performance troubleshooting",
+  "category": "system-monitoring",
+  "tags": [
+    "windows",
+    "diagnostics",
+    "gpu",
+    "monitoring",
+    "gaming",
+    "nvidia",
+    "performance",
+    "crash-analysis",
+    "temperature",
+    "obsidian",
+    "reporting"
+  ],
+  "license": "MIT",
+  "compatibility": {
+    "os": [
+      "Windows 11",
+      "Windows 10"
+    ],
+    "claude_version": ">=1.0.0",
+    "architecture": [
+      "x64"
+    ]
+  },
+  "dependencies": {
+    "external": {
+      "nvidia-smi": {
+        "required": true,
+        "description": "NVIDIA GPU monitoring tool (included with NVIDIA drivers)",
+        "install_url": "https://www.nvidia.com/drivers"
+      },
+      "powershell": {
+        "required": true,
+        "min_version": "5.1",
+        "description": "PowerShell for script execution"
+      }
+    },
+    "optional": {
+      "obsidian": {
+        "required": false,
+        "description": "For Markdown report viewing with advanced features"
+      }
+    },
+    "skills": []
+  },
+  "installation": {
+    "installer_script": "installer/install.ps1",
+    "install_path": "~/.claude/",
+    "requires_admin": false,
+    "post_install": [
+      "Configure Obsidian vault path (optional)",
+      "Set up email notifications (optional)",
+      "Capture baseline performance"
+    ]
+  },
+  "features": [
+    "Real-time GPU/CPU temperature monitoring",
+    "Crash detection and pattern analysis",
+    "Multi-format reporting (Obsidian Markdown + HTML Email)",
+    "Session management with /diag commands",
+    "Baseline comparison analytics",
+    "Automated recommendations engine",
+    "Anomaly detection (thermal spikes, power limiting, throttling)",
+    "VRAM usage and memory pressure tracking",
+    "Windows Event Log correlation",
+    "Historical session tracking"
+  ],
+  "commands": [
+    {
+      "command": "/diag start",
+      "description": "Start diagnostic monitoring session",
+      "usage": "/diag start [session-name] [activity-name]",
+      "example": "/diag start nms \"No Man's Sky\""
+    },
+    {
+      "command": "/diag stop",
+      "description": "Stop session and generate comprehensive reports",
+      "usage": "/diag stop",
+      "example": "/diag stop"
+    },
+    {
+      "command": "/diag status",
+      "description": "Check current session status and live metrics",
+      "usage": "/diag status",
+      "example": "/diag status"
+    }
+  ],
+  "skill_file": "SKILL.md",
+  "bundled_resources": {
+    "scripts": [
+      "scripts/performance-check.ps1",
+      "scripts/monitor-temps-simple.ps1",
+      "scripts/start-session.ps1",
+      "scripts/stop-session.ps1",
+      "scripts/get-session-status.ps1",
+      "scripts/analyze-session.ps1",
+      "scripts/run-timed-diagnostic.ps1",
+      "scripts/cleanup-old-data.ps1"
+    ]
+  },
+  "links": {
+    "repository": "https://github.com/jstephens/claude-skill-windows-diagnostics",
+    "documentation": "https://github.com/jstephens/claude-skill-windows-diagnostics/blob/main/docs/",
+    "issues": "https://github.com/jstephens/claude-skill-windows-diagnostics/issues",
+    "marketplace": "https://github.com/claude-skills-marketplace"
+  },
+  "pricing": {
+    "model": "free",
+    "license_type": "open-source"
+  },
+  "stats": {
+    "downloads": 0,
+    "rating": 0,
+    "stars": 0
+  }
+}

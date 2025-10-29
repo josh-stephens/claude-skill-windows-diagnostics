@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "use_tls": true,
+  "from_email": "your-email@gmail.com",
+  "to_email": "recipient@gmail.com",
+  "include_attachments": false,
+  "send_on_crash_only": false
+}

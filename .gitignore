@@ -1,0 +1,38 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# PowerShell
+*.ps1xml
+
+# Logs
+*.log
+*.csv
+temp-log.csv
+
+# Config files with credentials
+*-credentials.xml
+email-config.json
+telegram-config.json
+
+# Session data
+sessions/*.json
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Personal data
+baseline-*.csv
+*-session-*.csv
+diagnostic-report-*.txt
+
+# OS
+.DS_Store
+*~
