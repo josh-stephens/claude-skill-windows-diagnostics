@@ -1,0 +1,14 @@
+{
+  "plugins": [
+    {
+      "id": "windows-system-diagnostics",
+      "name": "Windows System Diagnostics",
+      "version": "1.1.0",
+      "path": ".",
+      "description": "Comprehensive GPU/CPU monitoring and crash analysis for Windows 11 with NVIDIA graphics. Track temperatures, performance metrics, and generate diagnostic reports during gaming or stress testing.",
+      "author": "Josh Stephens",
+      "license": "MIT",
+      "tags": ["windows", "diagnostics", "gpu", "monitoring", "gaming", "nvidia", "performance", "crash-analysis"]
+    }
+  ]
+}
